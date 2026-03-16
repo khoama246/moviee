@@ -1,50 +1,62 @@
-# Welcome to your Expo app 👋
+# 🎬 Moviee
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Moviee** is a modern mobile movie browsing application built with **React Native** and **Expo**. The app allows users to explore movies, view detailed information, and discover trending content through a clean and responsive interface powered by **Tailwind CSS** and a scalable backend using **Appwrite**.
 
-## Get started
+## Features
 
-1. Install dependencies
+- Browse and search for movies
+- View detailed movie information
+- Discover trending and popular movies
+- Backend services powered by Appwrite
 
-   ```bash
-   npm install
-   ```
+## Tech Stack
 
-2. Start the app
+The application is built using the following technologies:
 
-   ```bash
-   npx expo start
-   ```
+- **React Native** – Cross-platform mobile development
+- **Expo** – Development platform for React Native
+- **Tailwind CSS (NativeWind)** – Utility-first styling
+- **Appwrite** – Backend-as-a-Service for database and APIs
+- **Expo Router** – File-based navigation system
 
-In the output, you'll find options to open the app in a
+## Getting Started
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Follow these steps to run the project locally.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### 1. Clone the repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/your-username/moviee.git
+cd moviee
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Install dependencies
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 3. Start the development server
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+After running the command, you can open the app in:
 
-Join our community of developers creating universal apps.
+- **Expo Go**
+- **Android Emulator**
+- **iOS Simulator**
+- **Development Build**
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🔧 Environment Setup
+
+This project uses **Appwrite** as the backend service.
+Create a `.env` file in the root directory and add your configuration:
+
+```
+EXPO_PUBLIC_MOVIE_API_KEY=
+EXPO_PUBLIC_APPWRITE_PROJECT_ID=
+EXPO_PUBLIC_APPWRITE_DATABASE_ID=
+EXPO_PUBLIC_APPWRITE_TABLE_ID=
+```
